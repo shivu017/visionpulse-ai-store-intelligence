@@ -1,0 +1,37 @@
+Demo Video Script
+
+Title:
+Purplle Tech Challenge 2026 – VisionPulse AI Demo
+
+1. Hello, this is VisionPulse AI, an AI-powered Store Intelligence System built for Purplle Tech Challenge 2026.
+
+2. The system takes raw CCTV video as input, detects customers using YOLO, assigns tracking IDs, generates store events, stores them in a database, exposes analytics APIs, and visualizes insights on a dashboard.
+
+3. Start backend:
+uvicorn backend.main:app --reload
+
+4. Show Swagger docs:
+http://127.0.0.1:8000/docs
+
+5. Run video processor:
+python -m vision.video_processor --source data/videos/input.mp4
+
+6. Show processed output video:
+data/output/processed_output.mp4
+
+7. Run dashboard:
+streamlit run dashboard/app.py
+
+8. Show metrics:
+- total entered
+- current occupancy
+- dwell alerts
+- crowd alerts
+- event table
+- anomaly table
+
+9. Explain production readiness:
+The code is modular, API-based, event-driven, and can scale with Kafka, Redis, PostgreSQL, Docker, and cloud deployment.
+
+10. Closing:
+Thank you. This is my submission for Purplle Tech Challenge 2026.
